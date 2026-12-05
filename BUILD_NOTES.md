@@ -75,7 +75,7 @@ not claiming them as original reports.
 ### Environment note (not an OpenMinion bug)
 `ollama pull` failed on our box because the registry redirects to a Cloudflare R2 host and Ollama's client
 refuses redirect targets that resolve to a non-public IP (our DNS proxy uses 198.18.0.0/15).
-`tools/fetch_ollama_model.sh` (in the build workspace) downloads the manifest and blobs with curl and
+`scripts/fetch_ollama_model.sh` downloads the manifest and blobs with curl and
 verifies sha256 instead.
 
 ### Our own limitation found in the demo
